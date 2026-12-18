@@ -108,7 +108,7 @@ Uses a scatter plot to examine the relationship between customer ratings and lis
 ```text
 Airbnb-Market-Analysis/
 │
-├── airnb.csv
+├── airbnb.csv
 ├── Airbnb_Market_Analysis.ipynb
 └── README.md
 ```
