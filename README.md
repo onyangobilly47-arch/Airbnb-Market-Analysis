@@ -103,16 +103,6 @@ Uses a scatter plot to examine the relationship between customer ratings and lis
 - Missing promotional prices limit the analysis of discounts.
 - The dataset does not provide verified booking volumes, occupancy rates or actual rental revenue.
 
-## Project Structure
-
-```text
-Airbnb-Market-Analysis/
-│
-├── airbnb.csv
-├── Airbnb_Market_Analysis.ipynb
-└── README.md
-```
-
 ## How to Run the Project
 
 1. Clone or download this repository.
